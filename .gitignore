@@ -1,4 +1,11 @@
-# Downloaded data (large bulk files — don't commit)
+# Downloaded bulk data + tidy cache (hundreds of MB — never commit)
 data/
 *.zip
+
+# Generated CSVs are ignored by default...
 *.csv
+
+# ...except the committed deliverable in out/ (placed AFTER *.csv so the
+# negation wins). The other out/ deliverables (.png/.json/.md) aren't matched
+# by any rule above, so they commit normally.
+!out/summary.csv

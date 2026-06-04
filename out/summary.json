@@ -1,0 +1,7 @@
+[
+  {"area_code":"US","area_name":"United States","as_of":"2026-06-04","latest_rate":3.625,"last_change_date":"2025-12-11","change":"-0.25","unit":"Per cent per year","unit_mult":"Units","decimals":"Four","source_ref":"US Federal Reserve System","title":"Central bank policy rates - United States - Monthly - End of period"},
+  {"area_code":"XM","area_name":"Euro area","as_of":"2026-06-04","latest_rate":2,"last_change_date":"2025-06-11","change":"-0.25","unit":"Per cent per year","unit_mult":"Units","decimals":"Four","source_ref":"European Central Bank","title":"Central bank policy rates - Euro area - Monthly - End of period"},
+  {"area_code":"GB","area_name":"United Kingdom","as_of":"2026-06-04","latest_rate":3.75,"last_change_date":"2025-12-18","change":"-0.25","unit":"Per cent per year","unit_mult":"Units","decimals":"Four","source_ref":"Bank of England","title":"Central bank policy rates - United Kingdom - Daily - End of period"},
+  {"area_code":"JP","area_name":"Japan","as_of":"2026-06-04","latest_rate":0.75,"last_change_date":"2025-12-22","change":"+0.25","unit":"Per cent per year","unit_mult":"Units","decimals":"Four","source_ref":"Bank of Japan","title":"Central bank policy rates - Japan - Daily - End of period"},
+  {"area_code":"CH","area_name":"Switzerland","as_of":"2026-06-04","latest_rate":0,"last_change_date":"2025-06-20","change":"-0.25","unit":"Per cent per year","unit_mult":"Units","decimals":"Four","source_ref":"Swiss National Bank","title":"Central bank policy rates - Switzerland - Daily - End of period"}
+]
