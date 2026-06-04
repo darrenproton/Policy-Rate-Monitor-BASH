@@ -1,2 +1,6 @@
 area_code,area_name,as_of,latest_rate,last_change_date,change,unit,unit_mult,decimals,source_ref,title
+US,"United States",2026-06-04,3.625,2025-12-11,-0.25,"Per cent per year","Units","Four","US Federal Reserve System","Central bank policy rates - United States - Monthly - End of period"
+XM,"Euro area",2026-06-04,2,2025-06-11,-0.25,"Per cent per year","Units","Four","European Central Bank","Central bank policy rates - Euro area - Monthly - End of period"
 GB,"United Kingdom",2026-06-04,3.75,2025-12-18,-0.25,"Per cent per year","Units","Four","Bank of England","Central bank policy rates - United Kingdom - Daily - End of period"
+JP,"Japan",2026-06-04,0.75,2025-12-22,+0.25,"Per cent per year","Units","Four","Bank of Japan","Central bank policy rates - Japan - Daily - End of period"
+CH,"Switzerland",2026-06-04,0,2025-06-20,-0.25,"Per cent per year","Units","Four","Swiss National Bank","Central bank policy rates - Switzerland - Daily - End of period"
