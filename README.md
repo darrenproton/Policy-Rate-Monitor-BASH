@@ -13,6 +13,17 @@ No Python, no gnuplot — just `bash`, the standard Unix toolchain, and ImageMag
 **step** because policy rates are forward-filled (a rate holds until the bank changes it). You can
 see Switzerland's negative-rate era, the 2022–23 hiking cycle, and Japan's recent exit from zero.*
 
+## Two views from one run — the report PNG *and* the live terminal
+
+Every `report` writes the PNG into `report.md` **and** draws the same series as an ASCII chart in
+your terminal, so you can sanity-check the result without leaving the shell:
+
+![The same run shown as the report PNG above and an ASCII chart in the terminal below](out/terminal-and-report.png)
+
+*A `GB` run over the full history (1959→present): the rendered step chart in the report (top) and the
+zero-dependency ASCII chart printed to the terminal (bottom) — the UK's near-17 % peak in 1979 is
+unmistakable in both.*
+
 ## How it meets the brief
 
 | Brief deliverable | Where |
